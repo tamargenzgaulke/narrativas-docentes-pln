@@ -37,9 +37,6 @@ Meu amigo Bastiãozinho,NEGATIVO,"['Saudade', 'Empatia']","['Infância', 'Educa�
 Papai e a reunião de pais,POSITIVO,"['Felicidade', 'Orgulho', 'Esforço']","['Influência familiar', 'Educação', 'Realização de sonhos', 'Valor do estudo']",Emotivo,Inspirar
 Menino da roça,POSITIVO,"['Paixão', 'Realização', 'Orgulho']","['Educação', 'Docência', 'Formação Acadêmica']",Formal,Informar
 A superação do José Carlos,NEGATIVO,[],"['formação acadêmica', 'experiências pessoais']",Narrativo,Apresentar a trajetória e características de José Carlos
-Esquizofrenia,NEGATIVO,"['Resiliência', 'Determinação', 'Orgulho']","['Supereração', 'Educação', 'Família', 'História de vida']",Emotivo,Inspirar e motivar através da história de vida de superação do professor José Carlos.
-Políticas públicas,NEGATIVO,[],"['Educação', 'História de vida', 'Superacão']",Informal,Autoapresentação
-A superação do José,POSITIVO,[],"['trajetória de vida', 'educação', 'superando desafios']",Narrativo,Compartilhar a história de superação e conquistas de José Carlos
 "Histórias de gente, história de um lugar",POSITIVO,[],"['memória', 'cultura', 'história', 'comunidade']","Narrativo, reflexivo",Compartilhar experiências pessoais e resgatar a história e a cultura da comunidade
 Eu,POSITIVO,[],"['Identidade', 'Relacionamentos']",Informativo,Apresentar diferentes papéis desempenhados pelo professor
 Dá ver de dá,NEGATIVO,"['Felicidade', 'Resiliência']","['Resiliência', 'Superar obstáculos', 'Enfrentar críticas']",Determinado,Inspirar
@@ -71,9 +68,6 @@ Biografia Profº Cido,POSITIVO,"['Nostalgia', 'Determinação', 'Gratidão']","[
 O Sanduíche,POSITIVO,"['Alegria', 'Gratidão', 'Esforço']","['Educação pública', 'Esforço', 'Gratidão', 'Inclusão social']",Emotivo,Inspirar e destacar a importância do papel dos professores na vida dos alunos
 Almoço de Domingo,POSITIVO,[],[],,
 A VIDA E ARTE DO EDGAR,POSITIVO,['Alegria'],"['Família', 'Infância', 'Adolescência', 'Trabalho']",Emotivo,Narrar a história de vida de Edgar de forma nostálgica e sentimental.
-Formatura,POSITIVO,"['Gratidão', 'Esperança', 'Inspiracional']","['Solidariedade', 'Atuação social', 'Perseverança', 'Emancipação das famílias']",Inspiracional,Inspirar à perseverança e à atuação social em prol da emancipação das pessoas
-Formatura,POSITIVO,"['Esperança', 'Gratidão', 'Inspiracional']","['Solidariedade', 'Transformação social', 'Educação', 'Persistência']",Inspirador e motivacional,Inspirar e motivar à ação social e educativa
-Retrospectiva da Secretaria Municipal de Educação de 2013 a 2020,POSITIVO,[],[],,
 A História de João Antônio Alves (Professor),NEGATIVO,"['Esperança', 'Gratidão']","['Solidariedade', 'Educação', 'Emancipação', 'Persistência']",Esperançoso e inspirador,Inspirar e motivar os jovens a persistirem na luta por dias melhores e pela emancipação das famílias
 A Senhora Nira,NEGATIVO,['Surpresa'],"['História da educação', 'Participação da comunidade na escola']",Informativo,Compartilhar uma curiosidade sobre a história da escola e mostrar a ligação da comunidade com a instituição
 Uma superação pela História,POSITIVO,[],[],,
@@ -88,7 +82,3 @@ Um legado da autogestão e da vida comunitária,NEGATIVO,"['Recordação', 'Refl
 A Química do ensino,NEGATIVO,[],"['história pessoal', 'experiências de vida', 'formação acadêmica', 'atuação profissional']","O texto apresenta um tom reflexivo e informativo, destacando aspectos da vida e carreira de Helio dos Anjos Menegon, sem demonstrar juízos de valor explícitos.","O autor compartilha suas experiências e reflexões ao longo de sua trajetória pessoal e profissional, trazendo insights sobre a educação e o contexto social do Brasil em diferentes períodos."
 Imigrante no próprio país,NEGATIVO,[],"['formação acadêmica', 'experiências no exterior', 'profissão docente', 'mudança de país']",Informal,Compartilhar experiências pessoais e profissionais
 Do 'começo do mundo' ao topo da própria história,NEGATIVO,[],"['trajetória profissional', 'educação', 'trabalho bancário', 'experiências de vida']","Narrativo, informativo",Compartilhar experiências profissionais e de vida
-O encantamento que a gente cria,,[],[],,
-Gerar energia é gerar História,,"['Curiosidade', 'Orgulho', 'Reflexão']","['História da eletrificação', 'Usinas hidrelétricas', 'Desenvolvimento econômico', 'Impactos sociais']","Didático, informativo",Informar sobre a história da eletrificação e sua importância para o desenvolvimento do Estado de São Paulo
-Entrevista de História de Vida: Paulo Rubem de Souza Valente,,"['Alegria', 'Tristeza', 'Frustração']","['Educação', 'Memórias', 'Experiências', 'Tradições', 'Política Educacional']","Narrativo, reflexivo, nostálgico","Compartilhar memórias, experiências e reflexões sobre a educação e a vida no Colégio Pedro II, além de valorizar a amizade e a continuidade das relações com ex-colegas."
-União e sinergia,,[],"['origem familiar', 'infância', 'desafios pessoais', 'educação', 'evolução urbana']","Narrativo, informativo",Compartilhar as experiências pessoais e a evolução da cidade de São Paulo no contexto das décadas de 1940 e 1950.

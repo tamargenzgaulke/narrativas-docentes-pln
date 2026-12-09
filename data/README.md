@@ -17,4 +17,4 @@ Saídas derivadas, **sem os textos**:
 | Arquivo | Colunas |
 |---|---|
 | `clusters_sentimento.csv` | `title`, `cluster`, `sentimento`, `x`, `y` (UMAP) |
-| `perfis_emocionais_llm.csv` | `title`, `sentimento`, `perfil_emocional`, `temas`, `tom`, `intencao` |
+| `perfis_emocionais_llm.csv` | `title`, `sentimento`, `perfil_emocional`, `temas`, `tom`, `intencao` (83 narrativas, sem duplicatas; rótulos do LLM revisados manualmente) |

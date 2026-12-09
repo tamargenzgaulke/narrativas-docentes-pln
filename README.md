@@ -24,7 +24,8 @@ Museu da Pessoa ──(Selenium)──▶ 89 narrativas
       ├─ 02 · BERTimbau (mean pooling) → K-Means (k = 7) → KeyBERT → UMAP 2D
       │        └─ polaridade: nlptown/bert-base-multilingual-uncased-sentiment
       │
-      └─ 03 · LLM (gpt-3.5-turbo): perfil emocional, temas, tom, intenção → cruzamento com clusters
+      └─ 03 · LLM (gpt-3.5-turbo) sugere perfil emocional, temas, tom e intenção
+               → revisão manual dos rótulos → cruzamento com clusters
 ```
 
 | Etapa | Ferramentas |
@@ -34,7 +35,7 @@ Museu da Pessoa ──(Selenium)──▶ 89 narrativas
 | Clusterização e validação | scikit-learn (K-Means, Silhouette, Davies-Bouldin), UMAP |
 | Palavras-chave | KeyBERT (`distiluse-base-multilingual-cased-v1`) |
 | Sentimento | `nlptown/bert-base-multilingual-uncased-sentiment` |
-| Perfis emocionais | OpenAI API + interpretação qualitativa |
+| Perfis emocionais | OpenAI API (rótulos sugeridos) + revisão manual e interpretação qualitativa |
 
 ## Principais resultados
 
@@ -55,7 +56,9 @@ Museu da Pessoa ──(Selenium)──▶ 89 narrativas
 **Escolha de k:** o cotovelo aparece entre 7 e 9. Com k = 7, Silhouette = 0,075 e Davies-Bouldin = 2,20 (ver `figures/`). A separação é modesta, o que é esperado em textos longos e heterogêneos. Por isso a leitura qualitativa foi decisiva para interpretar os grupos.
 
 ### Sentimento e perfis emocionais
-- Polaridade automática (n = 89): **59 positivas, 25 negativas, 5 neutras**.
+- Polaridade automática (n = 89): **59 positivas (66%), 25 negativas (28%), 5 neutras (6%)**.
+  *Nota:* o texto do TCC informa 63% / 27% / 5% / 5% sem classificação. Esses percentuais foram calculados sobre o arquivo enriquecido, com 93 linhas (incluindo registros duplicados e 4 textos longos não classificados). Aqui os valores foram recalculados sobre o conjunto final, sem duplicatas.
+- Os perfis emocionais foram **sugeridos pelo LLM e revisados manualmente pela autora**, com categorização inspirada na Teoria Fundamentada (Charmaz) e na pesquisa (auto)biográfica.
 - Os perfis emocionais mais frequentes são **alegria, gratidão e esperança**, seguidos de saudade, orgulho e nostalgia.
 
 ![Top 10 perfis emocionais por cluster](figures/top10_perfis_emocionais_por_cluster.png)
@@ -73,7 +76,8 @@ O classificador de polaridade reduz cada narrativa a um único rótulo. A leitur
 - Textos longos são truncados em 512 tokens no BERT e no classificador de sentimento.
 - Os clusters têm baixa separação (Silhouette ≈ 0,07). As palavras-chave por cluster são sensíveis a textos dominantes; o cluster 5 é um exemplo.
 - O classificador de polaridade foi treinado em avaliações de produtos, não em narrativas.
-- Os rótulos de LLM variam entre execuções (`temperature = 0.7`).
+- Os rótulos sugeridos pelo LLM variam entre execuções (`temperature = 0.7`), daí a revisão manual.
+- A figura de perfis emocionais foi gerada a partir do arquivo enriquecido original, que contém alguns registros duplicados. As contagens podem estar levemente infladas. O CSV publicado (`perfis_emocionais_llm.csv`) já está sem duplicatas (83 narrativas com perfil).
 
 ## Estrutura
 
