@@ -1,0 +1,11 @@
+# dados brutos (textos integrais) — não publicar
+data/raw/*
+!data/raw/.gitkeep
+
+# segredos e ambiente
+.env
+.env/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

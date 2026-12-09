@@ -1,0 +1,94 @@
+title,sentimento,perfil_emocional,temas,tom,intencao
+Isso ocorria nos fundos de casa,POSITIVO,"['Alegria', 'Tristeza']","['Natureza', 'Infância', 'Saudade', 'Destruição ambiental']",Nostálgico,Compartilhar lembranças e reflexões sobre a destruição ambiental
+As aventuras de um menino cego,NEUTRO,"['Alegria', 'Inspirador']","['Superação', 'Educação Inclusiva', 'Família']",Inspirador,Inspirar
+A cartinha da minha filha.,POSITIVO,[],[],,
+O Estudante I,POSITIVO,"['Alegria', 'Amor', 'Devoção']","['Família', 'Religião', 'Natureza', 'Literatura']",Pessoal,Compartilhar
+NOITE SEM MÃE,NEUTRO,"['Motivação', 'Resiliência', 'Foco', 'Força', 'Fé']","['Educação', 'Motivação', 'Resiliência', 'Experiências de vida']",Emotivo,Inspirar
+"Não somos, apenas estamos....",POSITIVO,"['Gratidão', 'Orgulho', 'Esperança']","['Migração', 'Valores familiares', 'Trabalho', 'Família']",Pessoal,Compartilhar experiências pessoais e familiares
+Voluntário na UNAS,POSITIVO,"['Inspiração', 'Gratidão', 'Solidariedade']","['Voluntariado', 'Solidariedade', 'Impacto social', 'Conexão humana']",Emotivo,Inspirar
+Um final de semana na praia,POSITIVO,"['Alegria', 'Expectativa']","['Infância', 'Praia', 'Desejo de morar próximo ao mar']",Emotivo,Compartilhar lembranças positivas e um desejo pessoal
+Momentos de belas recordações.,POSITIVO,"['Nostalgia', 'Alegria']","['Educação', 'Infância', 'Família', 'Vocação']","Nostálgico, reflexivo",Compartilhar memórias e reflexões sobre sua trajetória pessoal e profissional
+O dia que tirei a camiseta na praia sem medo de ser feliz,NEGATIVO,"['Resiliência', 'Autoaceitação', 'Amor']","['Autoaceitação', 'Superar desafios', 'Apoio emocional']",Pessoal,Inspirar
+Entrevista de Jasiel Martins dos Santos,POSITIVO,[],[],,
+Entrevista de Bernd Fichtner,POSITIVO,[],[],,
+História,POSITIVO,[],"['desafios da educação', 'indisciplina', 'falta de recursos', 'relação professor-aluno', 'inclusão digital', 'ações comunitárias']",Entrevista,Compartilhar experiências como professor e destacar desafios e ações desenvolvidas na educação e na comunidade
+"Maria Antonucci Straccia, minha mãe",POSITIVO,[],[],,
+Set'so Fulni-ô,NEGATIVO,"['Respeito', 'Identidade cultural']","['Identidade cultural', 'Respeito à natureza', 'Educação indígena']",Respeitoso e reflexivo,Compartilhar experiência e valores culturais
+Me aproximando das pessoas,POSITIVO,"['Felicidade', 'Amor', 'Proteção']","['Trabalho voluntário', 'Conforto', 'Religião']",Emotivo,Inspirar
+Preservar a História do Clube da Esquina na Escola Pública,POSITIVO,"['Alegria', 'Entusiasmo', 'Orgulho']","['Educação Musical', 'Valorização da Cultura Brasileira', 'Integração entre Gerações']",Entusiasmado e Apreciativo,"Valorizar a música brasileira, compartilhar conhecimento com os alunos e reconhecer a importância do Clube da Esquina na cultura musical"
+história de vida,POSITIVO,['Esperança'],"['Educação', 'Cidadania', 'Formação docente']",Esperançoso,Inspirar
+História de Vida.,POSITIVO,"['Determinação', 'Esperança']","['Vocação', 'Superando adversidades', 'Educação']",Motivacional,Inspirar
+Minha professora inesquecível,POSITIVO,"['Alegria', 'Saudade']","['Relação professor-aluno', 'Memórias afetivas', 'Gratidão']",Emotivo,Recordar e homenagear uma professora marcante na vida do autor
+Lembranças da Infância,POSITIVO,"['Saudade', 'Cura', 'Aprendizado']","['Imigração', 'Família', 'Cultura']",Nostálgico,Compartilhar vivências familiares e culturais
+aaaaaaaaa,POSITIVO,[],"['formação acadêmica', 'história oral', 'museu']",Informativo,Apresentar a trajetória acadêmica e profissional de Lucas
+Sérgio,POSITIVO,"['Alegria', 'Saudade', 'Saudosismo', 'Desafio', 'Realização']","['Educação', 'Experiência escolar', 'Desafios acadêmicos', 'Realização profissional']",Nostálgico e motivacional,Compartilhar experiências e reflexões sobre a trajetória acadêmica e profissional
+Minha infância no mato,POSITIVO,"['Nostalgia', 'Felicidade']","['Infância', 'Natureza', 'Simplicidade', 'Felicidade']",Nostálgico,Compartilhar lembranças e transmitir a ideia de que a felicidade pode ser encontrada na simplicidade
+Resumo Histórico da Minha Vida,NEGATIVO,[],[],,
+Um pouco da minha vida,POSITIVO,[],['formação docente'],Informativo,
+Sérgio dos Santos Jorge,POSITIVO,[],"['história', 'educação', 'trajetória profissional', 'pesquisa']",Informativo,Apresentar a trajetória profissional do historiador
+"""A vila""",NEGATIVO,['Saudade'],"['Infância', 'Nostalgia', 'Brincadeiras']",Emotivo,Compartilhar lembranças nostálgicas
+Personagens da minha infância,POSITIVO,"['Ternura', 'Nostalgia']","['Infância', 'Memórias', 'Personagens marcantes']",Nostálgico,Relembrar e compartilhar experiências marcantes da infância
+Com chave nas mãos quero abrir as portas e existem portas,NEGATIVO,"['Reflexão', 'Determinação', 'Gratidão']","['Vocação', 'Escolhas de vida', 'Educação', 'Religião']",Reflexivo e grato,Compartilhar experiências e reflexões pessoais sobre sua trajetória profissional e de vida.
+Minha História- Nicácio,POSITIVO,"['Esperança', 'Gratidão', 'Determinação']","['Superar adversidades', 'Educação como transformação', 'Incentivo familiar']",Esperançoso,Inspirar e motivar outros a acreditarem na educação como meio de superação
+meus filhos,POSITIVO,"['Alegria', 'Esperança']","['Família', 'Alegria', 'Esperança']",Emotivo,Expressar gratidão e amor pelos filhos
+História da minha vida,NEGATIVO,"['Esperança', 'Adaptação', 'Família']","['Educação especial', 'Superar desafios', 'Inclusão', 'Família']","Narrativo, pessoal","Compartilhar a jornada de superação e adaptação de uma pessoa surda no ambiente escolar, destacando a importância da família e da educação inclusiva."
+Meu momento,POSITIVO,"['Orgulho', 'Determinação', 'Superar obstáculos']","['Educação indígena', 'Ação afirmativa', 'Representatividade', 'Cotas', 'Superar preconceitos']","Inspirador, combativo",Inspirar e dar visibilidade à luta por representatividade indígena na educação
+Meu amigo Bastiãozinho,NEGATIVO,"['Saudade', 'Empatia']","['Infância', 'Educação', 'Simplicidade']",Nostálgico,Compartilhar uma memória afetiva da infância
+Papai e a reunião de pais,POSITIVO,"['Felicidade', 'Orgulho', 'Esforço']","['Influência familiar', 'Educação', 'Realização de sonhos', 'Valor do estudo']",Emotivo,Inspirar
+Menino da roça,POSITIVO,"['Paixão', 'Realização', 'Orgulho']","['Educação', 'Docência', 'Formação Acadêmica']",Formal,Informar
+A superação do José Carlos,NEGATIVO,[],"['formação acadêmica', 'experiências pessoais']",Narrativo,Apresentar a trajetória e características de José Carlos
+Esquizofrenia,NEGATIVO,"['Resiliência', 'Determinação', 'Orgulho']","['Supereração', 'Educação', 'Família', 'História de vida']",Emotivo,Inspirar e motivar através da história de vida de superação do professor José Carlos.
+Políticas públicas,NEGATIVO,[],"['Educação', 'História de vida', 'Superacão']",Informal,Autoapresentação
+A superação do José,POSITIVO,[],"['trajetória de vida', 'educação', 'superando desafios']",Narrativo,Compartilhar a história de superação e conquistas de José Carlos
+"Histórias de gente, história de um lugar",POSITIVO,[],"['memória', 'cultura', 'história', 'comunidade']","Narrativo, reflexivo",Compartilhar experiências pessoais e resgatar a história e a cultura da comunidade
+Eu,POSITIVO,[],"['Identidade', 'Relacionamentos']",Informativo,Apresentar diferentes papéis desempenhados pelo professor
+Dá ver de dá,NEGATIVO,"['Felicidade', 'Resiliência']","['Resiliência', 'Superar obstáculos', 'Enfrentar críticas']",Determinado,Inspirar
+O Epitáfio de Aluísio,POSITIVO,"['Reflexão', 'Resiliência']","['Resiliência', 'Desafios da profissão docente', 'Persistência']",Reflexivo,Refletir sobre a experiência dos professores de uma geração em meio a adversidades
+MEU PRIMEIRO SHOW DE ROCK,POSITIVO,"['Nostalgia', 'Alegria']","['Memórias', 'Experiências de vida', 'Shows de rock', 'Primeiro emprego']",Nostálgico e reflexivo,Recordar e compartilhar memórias pessoais
+E.M. Profª Zita Ferrari,POSITIVO,"['Alegria', 'Satisfação']","['Educação', 'Convivência', 'Aprendizado']",Acolhedor e motivador,Compartilhar uma experiência positiva sobre a relação entre professores e alunos
+A importância do trabalho,NEGATIVO,"['Gratidão', 'Determinação', 'Independência']","['Independência financeira', 'Desejo de aprender', 'Influência familiar', 'Carreira profissional']",Inspirador,Compartilhar experiências pessoais e mostrar a importância da independência financeira e profissional
+Palavra isolada não faz texto corrido,NEGATIVO,"['Desconfiança', 'Reflexão', 'Cautela', 'Resignação']","['Rejeição', 'Escrita', 'Contexto social', 'Mudanças']",Reflexivo,Refletir sobre a eficácia da comunicação em meio a um contexto de mudanças sociais e incertezas
+O resultado final,POSITIVO,"['Alegria', 'Nervosismo', 'Alívio']","['Conclusão de curso', 'Expectativa', 'Aprovação', 'Família']",Emotivo,Compartilhar uma experiência marcante
+EnzoJose10 história da vida dele atualmente,POSITIVO,"['Alegria', 'Orgulho']","['Infância', 'Educação', 'Sonhos']",Informal,Compartilhar informações sobre Enzo José e seus interesses atuais e futuros
+Samurai De Jardim,NEUTRO,"['Despreocupação', 'Desperdício', 'Descuido']","['Humor', 'Comparação', 'Cuidado com o ambiente']",Humorístico,Entreter
+Elô meu elo,POSITIVO,"['Saudade', 'Carinho', 'Afeto', 'Inocência']","['Família', 'Afeto', 'Convivência', 'Infância']",Emotivo,Relembrar e homenagear a avó
+Sou professor - POIE,NEGATIVO,[],[],,
+A vida docente,NEGATIVO,"['Surpresa', 'Felicidade']","['Vocação', 'Transformação pessoal', 'Escolhas de carreira', 'Felicidade']",Emotivo,Compartilhar experiência pessoal e transmitir satisfação com a profissão docente
+Os brinquedos de Margô,POSITIVO,"['Reflexão', 'Preocupação']","['Vida', 'Morte', 'Conexão', 'Pandemia']",Pessoal e reflexivo,Refletir sobre a fragilidade da vida e as relações afetivas
+Trabalho Voluntário,POSITIVO,[],[],,
+Evolução familiar,POSITIVO,"['Saudade', 'Resiliência', 'Gratidão']","['Resiliência familiar', 'Dificuldades financeiras', 'Educação', 'Trabalho árduo']","Narrativo, reflexivo",Compartilhar a história de superação e esforço das gerações passadas
+Faltava luz... sobravam histórias,POSITIVO,[],[],,
+"Conga, Kichute e Bamba",POSITIVO,['Nostalgia'],"['Nostalgia', 'Infância', 'Memórias', 'Tênis', 'Cultura popular']",Reflexivo,Compartilhar memórias nostálgicas e reflexões sobre objetos marcantes da infância
+Ser Professor...,POSITIVO,"['Inspirado', 'Gratidão']","['Influência de professores', 'Educação', 'Superando desafios']",Emotivo,Inspirar
+Primeiras vezes,NEUTRO,"['Medo', 'Insegurança', 'Confusão']","['Assalto', 'Insegurança', 'Álcool']",Narrativo,Alertar sobre os perigos da vulnerabilidade em situações de consumo de álcool e deslocamento noturno
+O Clube da Esquina e a minha paixão por música,POSITIVO,"['Alegria', 'Gratidão', 'Inspiração']","['Influência da música na formação pessoal', 'Escolha profissional', 'Arte e poesia']",Emotivo,Compartilhar experiência pessoal e destacar a importância da música na formação pessoal e profissional.
+HISTÓRIA DA POIE DIVA,POSITIVO,[],"['história pessoal', 'família', 'mudanças urbanas']",Pessoal e descritivo,Compartilhar experiências pessoais
+Uma letra para Minas Gerais e meu ancestrais,POSITIVO,"['Admiração', 'Gratidão']","['Música brasileira', 'Clube da Esquina', 'Identidade cultural']",Entusiasta e admirativo,"Expressar admiração pela música brasileira e pelo Clube da Esquina, e possivelmente compartilhar sua própria criação musical"
+Encontrar-me,POSITIVO,"['Tristeza', 'Frustração']","['Emoções', 'Tristeza', 'Frustração']",Emotivo,Desabafar
+Dia C – a batalha canística pela cana de sete gomos,POSITIVO,"['Paixão', 'Amor pela Arte']","['Arte', 'Educação', 'Aprendizado', 'Ensino']",Poético,Inspirar
+"Meu lugar, minha história...",POSITIVO,"['Alegria', 'Saudade', 'Felicidade']","['Infância', 'Socialização', 'Felicidade', 'Liberdade']",Nostálgico e emotivo,Rememorar e celebrar as experiências positivas da infância em um contexto periférico
+Biografia Profº Cido,POSITIVO,"['Nostalgia', 'Determinação', 'Gratidão']","['Educação', 'Infância', 'Trabalho', 'Sonhos']",Nostálgico e determinado,Inspirar e compartilhar sua jornada de superação e decisão de se tornar professor
+O Sanduíche,POSITIVO,"['Alegria', 'Gratidão', 'Esforço']","['Educação pública', 'Esforço', 'Gratidão', 'Inclusão social']",Emotivo,Inspirar e destacar a importância do papel dos professores na vida dos alunos
+Almoço de Domingo,POSITIVO,[],[],,
+A VIDA E ARTE DO EDGAR,POSITIVO,['Alegria'],"['Família', 'Infância', 'Adolescência', 'Trabalho']",Emotivo,Narrar a história de vida de Edgar de forma nostálgica e sentimental.
+Formatura,POSITIVO,"['Gratidão', 'Esperança', 'Inspiracional']","['Solidariedade', 'Atuação social', 'Perseverança', 'Emancipação das famílias']",Inspiracional,Inspirar à perseverança e à atuação social em prol da emancipação das pessoas
+Formatura,POSITIVO,"['Esperança', 'Gratidão', 'Inspiracional']","['Solidariedade', 'Transformação social', 'Educação', 'Persistência']",Inspirador e motivacional,Inspirar e motivar à ação social e educativa
+Retrospectiva da Secretaria Municipal de Educação de 2013 a 2020,POSITIVO,[],[],,
+A História de João Antônio Alves (Professor),NEGATIVO,"['Esperança', 'Gratidão']","['Solidariedade', 'Educação', 'Emancipação', 'Persistência']",Esperançoso e inspirador,Inspirar e motivar os jovens a persistirem na luta por dias melhores e pela emancipação das famílias
+A Senhora Nira,NEGATIVO,['Surpresa'],"['História da educação', 'Participação da comunidade na escola']",Informativo,Compartilhar uma curiosidade sobre a história da escola e mostrar a ligação da comunidade com a instituição
+Uma superação pela História,POSITIVO,[],[],,
+"""woosdtock"" mineiro",POSITIVO,"['Alegria', 'Saudade']","['Música', 'Shows', 'Experiência marcante']",Emotivo,Compartilhar uma memória positiva e marcante
+"""Uma arma na mão e um ódio no coração""",POSITIVO,"['Raiva', 'Ressentimento', 'Vingança']","['Bullying', 'Violência nas escolas', 'Comportamento agressivo']","Tenso, sombrio",Alertar sobre as consequências do bullying e comportamento agressivo
+Atuar para influenciar,NEGATIVO,[],"['formação acadêmica', 'movimento estudantil', 'sociedade', 'desigualdade social', 'ditadura militar', 'sindicalismo']","Informativo, histórico","Compartilhar a experiência e trajetória de Augusto César Petta em relação ao movimento estudantil, sindicalismo e a luta por direitos durante a ditadura militar no Brasil."
+Nossa contação de histórias,NEUTRO,"['Nostalgia', 'Respeito', 'Curiosidade']","['Cultura indígena', 'Ditadura militar', 'Preservação cultural', 'Histórias e tradições']","Narrativo, reflexivo",Compartilhar vivências e valorizar a cultura e história dos povos indígenas
+Uma educação plural para um país plural,NEGATIVO,"['Orgulho', 'Tristeza', 'Revolta', 'Saudade']","['Identidade indígena', 'Luta por direitos', 'Assimilação cultural', 'Descaso', 'Perdas familiares']","Emotivo, reflexivo","Compartilhar as experiências e desafios enfrentados por Budga e sua família, destacando a importância da preservação da cultura indígena e denunciando situações de descaso e discriminação"
+A parceria entre Cesupa e o projeto do CDI no Pará,NEGATIVO,"['Esperança', 'Satisfação', 'Comprometimento']","['Inclusão digital', 'Transformação social', 'Educação', 'Colaboração', 'Desenvolvimento regional']",Inspirador e comprometido com a causa social,"Compartilhar experiências positivas e motivar a continuidade do Projeto CDI, destacando a importância da participação social e da tecnologia na transformação das comunidades"
+Contabilizando o ensino,NEGATIVO,"['Nostalgia', 'Orgulho']","['Educação', 'História de vida', 'Política', 'Trabalho']","Nostálgico, informativo","Compartilhar experiências de vida e profissionais, destacando a importância da educação e do trabalho."
+Um legado da autogestão e da vida comunitária,NEGATIVO,"['Recordação', 'Reflexão', 'Engajamento']","['Família', 'Formação religiosa', 'Mudanças de localidade', 'Militância política', 'Engajamento comunitário']","Narrativo, pessoal, reflexivo","Compartilhar a história de vida e transformação pessoal de Joaquim Melo, destacando sua jornada desde sua origem humilde até sua atuação como líder comunitário."
+A Química do ensino,NEGATIVO,[],"['história pessoal', 'experiências de vida', 'formação acadêmica', 'atuação profissional']","O texto apresenta um tom reflexivo e informativo, destacando aspectos da vida e carreira de Helio dos Anjos Menegon, sem demonstrar juízos de valor explícitos.","O autor compartilha suas experiências e reflexões ao longo de sua trajetória pessoal e profissional, trazendo insights sobre a educação e o contexto social do Brasil em diferentes períodos."
+Imigrante no próprio país,NEGATIVO,[],"['formação acadêmica', 'experiências no exterior', 'profissão docente', 'mudança de país']",Informal,Compartilhar experiências pessoais e profissionais
+Do 'começo do mundo' ao topo da própria história,NEGATIVO,[],"['trajetória profissional', 'educação', 'trabalho bancário', 'experiências de vida']","Narrativo, informativo",Compartilhar experiências profissionais e de vida
+O encantamento que a gente cria,,[],[],,
+Gerar energia é gerar História,,"['Curiosidade', 'Orgulho', 'Reflexão']","['História da eletrificação', 'Usinas hidrelétricas', 'Desenvolvimento econômico', 'Impactos sociais']","Didático, informativo",Informar sobre a história da eletrificação e sua importância para o desenvolvimento do Estado de São Paulo
+Entrevista de História de Vida: Paulo Rubem de Souza Valente,,"['Alegria', 'Tristeza', 'Frustração']","['Educação', 'Memórias', 'Experiências', 'Tradições', 'Política Educacional']","Narrativo, reflexivo, nostálgico","Compartilhar memórias, experiências e reflexões sobre a educação e a vida no Colégio Pedro II, além de valorizar a amizade e a continuidade das relações com ex-colegas."
+União e sinergia,,[],"['origem familiar', 'infância', 'desafios pessoais', 'educação', 'evolução urbana']","Narrativo, informativo",Compartilhar as experiências pessoais e a evolução da cidade de São Paulo no contexto das décadas de 1940 e 1950.

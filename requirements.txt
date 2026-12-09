@@ -1,0 +1,17 @@
+pandas
+numpy
+openpyxl
+matplotlib
+seaborn
+scikit-learn
+nltk
+spacy
+wordcloud
+torch
+transformers
+sentence-transformers
+keybert
+umap-learn
+tqdm
+openai
+jupyterlab
